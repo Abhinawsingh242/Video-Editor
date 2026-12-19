@@ -7,6 +7,8 @@ The application provides user authentication, video uploading, video listing, th
 
 ---
 
+
+
 ## ⭐ Project Highlights
 
 - 🚀 Node.js backend
